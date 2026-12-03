@@ -73,6 +73,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   trivially constructible by users who actually need an empty
   `MessagesResponse`.
 
+## [0.0.9] - 2026-12-03
+
+Final release from this repository, published from the 0.0.8 commit (`d26016b`), not from this branch.
+Notice-only: no API or behavior changes from 0.0.8.
+
+### Changed
+- Crate description, README and crate docs now carry a deprecation notice: the `anthropic` crate name
+  has been transferred to Anthropic, who will publish future versions.
+- `homepage` and `repository` metadata now point to https://github.com/AbdelStark/anthropic-rs.
+
 ## [0.1.0]
 
 Initial release of the modernized SDK. See git history for details.
