@@ -1,3 +1,5 @@
+//! > **⚠️ Deprecated, name transferred to Anthropic.** This was an unofficial, community-built Rust SDK for the Anthropic API. The `anthropic` crate name has been handed over to Anthropic, who will publish future versions (starting at an incompatible semver, so builds pinned to 0.0.x keep working). Version 0.0.9 is the final release from this repository, which is now archived. This crate was not affiliated with, endorsed by, or sponsored by Anthropic. Anthropic and Claude are trademarks of Anthropic, PBC.
+//!
 //! # Anthropic Rust SDK
 //! This is the Rust SDK for Anthropic. It is a work in progress.
 //! The goal is to provide a Rust interface to the Anthropic API.

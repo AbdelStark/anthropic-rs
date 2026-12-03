@@ -1,14 +1,14 @@
 [package]
 name = "anthropic"
-version = "0.0.8"
+version = "0.0.9"
 authors = ["Abdelhamid Bakhta <@abdelhamidbakhta>"]
 edition = "2021"
 license = "MIT"
-homepage = "https://github.com/abdelhamidbakhta/anthropic-rs"
-repository = "https://github.com/abdelhamidbakhta/antrhopic-rs"
+homepage = "https://github.com/AbdelStark/anthropic-rs"
+repository = "https://github.com/AbdelStark/anthropic-rs"
 categories = ["api-bindings", "web-programming", "asynchronous"]
 keywords = ["anthropic", "async", "ai", "gpt", "claude"]
-description = "Anthropic Rust SDK."
+description = "Deprecated: the `anthropic` crate name has been transferred to Anthropic. This unofficial SDK is no longer maintained; future versions are published by Anthropic."
 readme = "README.md"
 
 [features]
